@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Zayniddin Choriyev 👋
 
-<!--
-**zayniddinchoriyev07-ai/zayniddinchoriyev07-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Python Developer & Telegram Bot Developer
 
-Here are some ideas to get you started:
+I build:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Telegram Bots
+* AI-powered Assistants
+* Business Automation Tools
+* Customer Support Solutions
+
+### Skills
+
+* Python
+* Telegram Bot API
+* AI Integration
+* Automation
+* GitHub
+
+### Current Focus
+
+Building AI tools and Telegram solutions for businesses.
+
+### Contact
+
+Available for freelance projects and collaborations.
